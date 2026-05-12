@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colombia Viva – Agencia de Turismo</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVEGACIÓN ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">Colombia <strong>Viva</strong></span>
+      </div>
+
+      <nav class="main-nav">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link">Inicio</a></li>
+
+          <!-- MENÚ DESPLEGABLE: Destinos -->
+          <li class="has-dropdown" id="menu-destinos">
+            <a href="#destinos" class="nav-link">Destinos ▾</a>
+            <ul class="dropdown" id="dropdown-destinos">
+              <li><a href="#destinos">🏔 Boyacá – Villa de Leyva</a></li>
+              <li><a href="#destinos">🌊 Cartagena de Indias</a></li>
+              <li><a href="#destinos">☕ Eje Cafetero</a></li>
+              <li><a href="#destinos">🌿 Amazonas</a></li>
+              <li><a href="#destinos">🏙 Bogotá D.C.</a></li>
+            </ul>
+          </li>
+
+          <!-- MENÚ DESPLEGABLE: Servicios -->
+          <li class="has-dropdown" id="menu-servicios">
+            <a href="#servicios" class="nav-link">Servicios ▾</a>
+            <ul class="dropdown" id="dropdown-servicios">
+              <li><a href="#servicios">✈ Tiquetes Aéreos</a></li>
+              <li><a href="#servicios">🏨 Hospedaje</a></li>
+              <li><a href="#servicios">🚌 Transporte Turístico</a></li>
+              <li><a href="#servicios">🗺 Tours Guiados</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Selector de idioma -->
+      <div class="lang-selector">
+        <button onclick="cambiarIdioma('es')" class="lang-btn active" id="btn-es">ES</button>
+        <button onclick="cambiarIdioma('en')" class="lang-btn" id="btn-en">EN</button>
+        <button onclick="cambiarIdioma('fr')" class="lang-btn" id="btn-fr">FR</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO / MENSAJE DE BIENVENIDA DINÁMICO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <p class="hero-saludo" id="mensaje-bienvenida">¡Bienvenido!</p>
+      <h1 class="hero-titulo" id="hero-titulo">Descubre la Magia de Colombia</h1>
+      <p class="hero-subtitulo" id="hero-subtitulo">
+        Desde las montañas de Boyacá hasta las playas del Caribe, cada rincón es una aventura única.
+      </p>
+      <a href="#destinos" class="btn-cta" id="btn-cta">Explorar Destinos</a>
+    </div>
+    <div class="hero-overlay"></div>
+  </section>
+
+  <!-- ===== SLIDER DE IMÁGENES ===== -->
+  <section class="slider-section" id="destinos">
+    <h2 class="section-title">Nuestros Destinos Destacados</h2>
+    <p class="section-subtitle">Déjate inspirar por la diversidad natural y cultural de Colombia</p>
+
+    <div class="slider-container">
+      <div class="slider-track" id="sliderTrack">
+
+        <div class="slide active">
+          <div class="slide-img" style="background: linear-gradient(135deg, #2d6a4f, #40916c);">
+            <div class="slide-icon">🏔</div>
+          </div>
+          <div class="slide-info">
+            <h3>Villa de Leyva – Boyacá</h3>
+            <p>Un pueblo colonial de piedra blanca que detiene el tiempo. Sus calles empedradas y arquitectura del siglo XVI la convierten en Patrimonio Nacional.</p>
+            <span class="slide-tag">Patrimonio Histórico</span>
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="slide-img" style="background: linear-gradient(135deg, #0077b6, #00b4d8);">
+            <div class="slide-icon">🌊</div>
+          </div>
+          <div class="slide-info">
+            <h3>Cartagena de Indias</h3>
+            <p>La joya del Caribe colombiano. Playas turquesas, murallas coloniales y una gastronomía inigualable esperan por ti en esta ciudad mágica.</p>
+            <span class="slide-tag">Playa & Cultura</span>
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="slide-img" style="background: linear-gradient(135deg, #6b4c2a, #a07850);">
+            <div class="slide-icon">☕</div>
+          </div>
+          <div class="slide-info">
+            <h3>Eje Cafetero</h3>
+            <p>Paisaje Cultural Cafetero, declarado Patrimonio de la Humanidad. Haciendas tradicionales, jeeps willys y el mejor café del mundo te esperan.</p>
+            <span class="slide-tag">Patrimonio UNESCO</span>
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="slide-img" style="background: linear-gradient(135deg, #1b4332, #52b788);">
+            <div class="slide-icon">🌿</div>
+          </div>
+          <div class="slide-info">
+            <h3>Amazonas</h3>
+            <p>El pulmón del mundo. Navega el río más caudaloso del planeta, convive con comunidades indígenas y descubre una biodiversidad sin igual.</p>
+            <span class="slide-tag">Ecoturismo</span>
+          </div>
+        </div>
+
+        <div class="slide">
+          <div class="slide-img" style="background: linear-gradient(135deg, #3a0ca3, #7209b7);">
+            <div class="slide-icon">🏙</div>
+          </div>
+          <div class="slide-info">
+            <h3>Bogotá D.C.</h3>
+            <p>La capital más alta del mundo (2.600 m). Arte urbano, museos de clase mundial, gastronomía de vanguardia y una vida nocturna vibrante.</p>
+            <span class="slide-tag">Ciudad & Arte</span>
+          </div>
+        </div>
+
+      </div><!-- /slider-track -->
+
+      <!-- Controles del slider -->
+      <button class="slider-btn prev" id="btnPrev" onclick="cambiarSlide(-1)">&#8249;</button>
+      <button class="slider-btn next" id="btnNext" onclick="cambiarSlide(1)">&#8250;</button>
+
+      <!-- Indicadores (dots) -->
+      <div class="slider-dots" id="sliderDots"></div>
+    </div>
+  </section>
+
+  <!-- ===== SECCIÓN SERVICIOS ===== -->
+  <section class="servicios-section" id="servicios">
+    <h2 class="section-title">Nuestros Servicios</h2>
+    <div class="servicios-grid">
+      <div class="servicio-card">
+        <div class="servicio-icon">✈</div>
+        <h3>Tiquetes Aéreos</h3>
+        <p>Las mejores tarifas a todos los destinos de Colombia y el mundo, con atención personalizada.</p>
+      </div>
+      <div class="servicio-card">
+        <div class="servicio-icon">🏨</div>
+        <h3>Hospedaje</h3>
+        <p>Hoteles boutique, fincas y haciendas seleccionadas por su calidad y autenticidad.</p>
+      </div>
+      <div class="servicio-card">
+        <div class="servicio-icon">🚌</div>
+        <h3>Transporte Turístico</h3>
+        <p>Vehículos cómodos y seguros con conductores expertos en cada región del país.</p>
+      </div>
+      <div class="servicio-card">
+        <div class="servicio-icon">🗺</div>
+        <h3>Tours Guiados</h3>
+        <p>Guías certificados bilingües que convierten cada salida en una experiencia memorable.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECCIÓN CONTACTO ===== -->
+  <section class="contacto-section" id="contacto">
+    <div class="contacto-inner">
+      <h2 class="section-title" style="color:#fff;">¿Listo para tu aventura?</h2>
+      <p style="color:#cce8d8; margin-bottom:2rem;">Contáctanos y diseñaremos el viaje perfecto para ti</p>
+      <div class="contacto-info">
+        <div class="contacto-item">📍 Tunja, Boyacá, Colombia</div>
+        <div class="contacto-item">📞 +57 (8) 742-0000</div>
+        <div class="contacto-item">✉ info@colombiaviva.com.co</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>© 2026 Colombia Viva – Agencia de Turismo. Todos los derechos reservados.</p>
+    <p style="margin-top:0.5rem; font-size:0.8rem; color:#aaa;">Programación Web – UNAD | Fase 4 – JavaScript Dinámico</p>
+  </footer>
+
+  <!-- Enlace al archivo JavaScript externo -->
+  <script src="scripts.js"></script>
+
+</body>
+</html>
